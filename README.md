@@ -18,6 +18,7 @@ HTML, CSS e JavaScript puros, sem etapa de build.
 | `app.js` | Telas, editor e gravação |
 | `nuvem.js` | Login e banco no site próprio (Supabase) |
 | `banco.sql` | Tabela e regras de acesso do banco |
+| `app.webmanifest`, `icone*` | Ícones e instalação no celular |
 | `logica.js` | Matérias, tópicos, ciclo do dia, revisões e busca |
 | `logica.test.js` | Testes da lógica |
 
