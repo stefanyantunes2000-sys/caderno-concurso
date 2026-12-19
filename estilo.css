@@ -21,6 +21,10 @@ p{margin:0}ul,ol{margin:0;padding:0;list-style:none}a{color:var(--ac)}b,strong{f
 [class^=c-],[class*=" c-"]{--p:light-dark(var(--a),color-mix(in oklab,var(--d) 58%,#2b2228));--t:light-dark(var(--d),var(--a));--m:light-dark(color-mix(in oklab,var(--a) 35%,var(--d)),color-mix(in oklab,var(--a) 75%,var(--d)))}
 .ico{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:9px;background:var(--p);color:var(--t)}.ico .ic{width:19px;height:19px}
 
+/* entrada, só no site próprio */
+#entrar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);min-height:100vh}.l-capa{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:40px clamp(24px,6vw,90px);background:var(--vinho);color:var(--vinho-on)}.l-capa .marca{padding:0;font-size:46px}.l-capa p:last-child{max-width:30ch;font-size:17px}
+#lf{display:grid;align-content:center;gap:14px;width:min(100%,400px);margin:auto;padding:40px 24px}#l-sub{margin-top:-10px}#l-ok{min-height:42px}#l-msg{font-weight:500}#l-msg:empty{display:none}#l-msg.ruim{color:var(--verm-t)}#lf .b{margin-left:-9px}#sair{text-decoration:underline}
+
 /* estrutura */
 #app{display:grid;grid-template-columns:224px minmax(0,1fr);min-height:100vh}
 #lado{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;scrollbar-width:none;padding:22px 12px;background:var(--vinho);color:var(--vinho-on)}#lado :focus-visible{outline-color:#f3c9d3}
@@ -125,6 +129,7 @@ footer{margin-top:22px;font-size:13px}
  #app{display:block}#lado{position:static;display:flex;align-items:center;gap:8px 12px;height:auto;padding:10px 18px;overflow:visible}.marca{padding:0;font-size:22px}#nova{order:3;width:auto;margin:0}nav{display:flex;margin-left:auto}#lado-mats{display:none}
  .folha{grid-template-columns:minmax(0,1fr)}#n-lado .b{display:flex}
 }
+@media(max-width:759px){#entrar{display:block}.l-capa{padding:32px 24px}.l-capa .marca{font-size:34px}.l-capa p:last-child{font-size:15px}#lf{padding:28px 24px}}
 @media(max-width:859px){.casa,.cols{grid-template-columns:minmax(0,1fr)}}
 @media(pointer:coarse){:root{--alt:44px}input,select,textarea{font-size:16px}.ck{padding:11px 0}.ck input{width:22px;height:22px;margin-top:0}#dia button,#dia .ck{min-height:44px}#dia-ops label,.ficha{min-height:40px}.ac,summary{padding-block:10px}.onde select{min-height:44px;font-size:16px}.busca .ic{top:14px}}
 @media(prefers-reduced-motion:reduce){.trilho{transition:none}}

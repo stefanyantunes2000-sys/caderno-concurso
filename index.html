@@ -35,6 +35,15 @@
   <symbol id="i-fora" viewBox="0 0 24 24"><path d="M6.500 3h11v18L12 17l-5.500 4z"/></symbol>
 </defs></svg>
 <button id="pula">Ir para o conteúdo</button>
+<section id="entrar" hidden>
+  <div class="l-capa"><p class="marca">Caderno</p><p>Suas matérias, anotações, erros e revisões para a prova, em um lugar só.</p></div>
+  <form id="lf"><h1 id="l-tit"></h1><p class="s" id="l-sub"></p>
+    <label id="l-campo-email">E-mail<input id="l-email" name="email" type="email" required autocomplete="username"></label>
+    <label id="l-campo-senha">Senha<input id="l-senha" name="senha" type="password" required></label>
+    <button class="p" id="l-ok"></button><p id="l-msg" role="status"></p>
+    <div class="b"><button type="button" class="q2" data-m="entrar">Já tenho conta</button><button type="button" class="q2" data-m="criar">Criar conta</button><button type="button" class="q2" data-m="esqueci">Esqueci a senha</button></div>
+  </form>
+</section>
 <div id="app">
 <header id="lado">
   <a class="marca" href="#caderno">Caderno</a>
@@ -59,7 +68,7 @@
       <div class="pilha"><div class="card" id="acertos"></div><div class="card" id="cal"></div></div>
       <div class="toda"><h2>Matérias</h2><ul id="mats"></ul></div>
     </div>
-    <footer>Tópicos do edital 01/2022, usados até sair o da FCC. Novidades na <a href="https://www.camarapoa.rs.gov.br/institucional/concursos">página de concursos da Câmara</a> e na <a href="https://www.concursosfcc.com.br">FCC</a>.</footer>
+    <footer>Tópicos do edital 01/2022, usados até sair o da FCC. Novidades na <a href="https://www.camarapoa.rs.gov.br/institucional/concursos">página de concursos da Câmara</a> e na <a href="https://www.concursosfcc.com.br">FCC</a>. <button class="q2" id="sair" hidden>Sair da conta</button></footer>
   </div></section>
 
   <section id="v-materia" hidden><div class="pg">
@@ -122,6 +131,7 @@
 <div id="toast" role="status" hidden><span id="tmsg"></span><button id="desf">Desfazer</button></div>
 <script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js"></script>
 <script src="logica.js"></script>
+<script src="nuvem.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

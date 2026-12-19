@@ -16,13 +16,17 @@ HTML, CSS e JavaScript puros, sem etapa de build.
 | `index.html` | Estrutura das telas e ícones |
 | `estilo.css` | Visual, tema claro e escuro |
 | `app.js` | Telas, editor e gravação |
+| `nuvem.js` | Login e banco no site próprio (Supabase) |
+| `banco.sql` | Tabela e regras de acesso do banco |
 | `logica.js` | Matérias, tópicos, ciclo do dia, revisões e busca |
 | `logica.test.js` | Testes da lógica |
 
 Para testar a lógica: `node logica.test.js`
 
-## Limite atual
+## Onde os dados ficam
 
-O login e o banco de dados são os do Claude (`window.claude`). Aberto fora de lá, o app aparece, mas não carrega nem salva anotações. Para funcionar em site próprio, falta trocar essa parte por outro banco com login.
+Dentro do Claude, o app usa o login e o banco de lá (`window.claude`). No site próprio, o `nuvem.js` oferece a mesma interface sobre o Supabase, então o `app.js` é igual nos dois lugares. Cada conta só lê e altera os próprios dados, pelas regras em `banco.sql`. A chave em `nuvem.js` é a pública.
+
+Para abrir o cadastro a outras pessoas, é preciso configurar um serviço de e-mail (SMTP) no Supabase. O padrão só envia para quem faz parte da organização.
 
 Os ids dos tópicos (como `port-0`) guardam o progresso salvo. Acrescente tópicos só no fim de cada lista, sem reordenar.
