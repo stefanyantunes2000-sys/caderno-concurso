@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Caderno de estudos CMPA</title>
+<meta name="claude:search" content="Caderno de estudos para concurso, organizado por matéria e tópico do edital de Assistente Legislativo I da Câmara Municipal de Porto Alegre. A pessoa escreve anotações com formatação e marca-texto, cria resumos, mantém um caderno de erros com resposta escondida para refazer questões e vê as revisões do dia. A tela inicial traz as matérias do dia, as revisões, a porcentagem de acertos por matéria e o calendário. Mostra também a semana com as matérias de cada dia. Visual de papelaria fina: barra vinho, cartões, títulos em serifa, ícone e cor para cada matéria. Também: planner de concurso, revisão espaçada, anotações tipo Notion.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a1d30" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#2c131e" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-caderno" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6zM9.500 3v18M3.500 7.500H7M3.500 12H7M3.500 16.500H7"/></symbol>
+  <symbol id="i-erro" viewBox="0 0 24 24"><path d="M5 5.500 19 18.500M18.500 5 5.500 19"/></symbol>
+  <symbol id="i-volta" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 3.500V8h-4.500"/></symbol>
+  <symbol id="i-busca" viewBox="0 0 24 24"><path d="M16 16l5 5M18 10.500a7.500 7.500 0 1 1-15 0 7.500 7.500 0 0 1 15 0z"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-folha" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM9 12h6M9 16h6"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></symbol>
+  <symbol id="i-num" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 4.500 5.500 4v4.500M4 14.500c0-1.300 2.500-1.300 2.500 0 0 1-2.500 2-2.500 3.500h2.700"/></symbol>
+  <symbol id="i-desfaz" viewBox="0 0 24 24"><path d="M8 5 4 9l4 4M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="i-refaz" viewBox="0 0 24 24"><path d="m16 5 4 4-4 4M20 9H10a6 6 0 0 0 0 12h3"/></symbol>
+  <symbol id="i-adm" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5zM5.500 9v8M10 9v8M14 9v8M18.500 9v8M3 20h18"/></symbol>
+  <symbol id="i-const" viewBox="0 0 24 24"><path d="M12 4v16M7.500 20h9M5 7h14M5 7l-2.800 7h5.600zM19 7l-2.800 7h5.600z"/></symbol>
+  <symbol id="i-afo" viewBox="0 0 24 24"><path d="M4 4v16h16M8.500 16v-4M12.500 16V8M16.500 16v-6"/></symbol>
+  <symbol id="i-trab" viewBox="0 0 24 24"><path d="M3 5h18v4H3zM5 9v11h14V9M10 13h4"/></symbol>
+  <symbol id="i-port" viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-9-2v14c4 0 7 .5 9 2 2-1.500 5-2 9-2V4c-4 0-7 .5-9 2zM12 6v14"/></symbol>
+  <symbol id="i-leg" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9.500 8h5M9.500 12h5"/></symbol>
+  <symbol id="i-rlm" viewBox="0 0 24 24"><path d="M4 7.500h6M7 4.500v6M14 7.500h6M5 15l4 4M9 15l-4 4M14 15.500h6M14 19h6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8.500 20h7M12 16v4"/></symbol>
+  <symbol id="i-red" viewBox="0 0 24 24"><path d="M4 20l1-4.500L16 4.500l3.500 3.500L8.500 19zM13.500 7l3.500 3.500"/></symbol>
+  <symbol id="i-fora" viewBox="0 0 24 24"><path d="M6.500 3h11v18L12 17l-5.500 4z"/></symbol>
+</defs></svg>
+<button id="pula">Ir para o conteúdo</button>
+<div id="app">
+<header id="lado">
+  <a class="marca" href="#caderno">Caderno</a>
+  <button class="p" id="nova"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg>Anotar</button>
+  <nav aria-label="Principal"><a href="#caderno"><svg class="ic" aria-hidden="true"><use href="#i-caderno"/></svg>Início</a><a href="#erros"><svg class="ic" aria-hidden="true"><use href="#i-erro"/></svg>Erros<span id="n-er"></span></a><a href="#revisar"><svg class="ic" aria-hidden="true"><use href="#i-volta"/></svg>Revisar<span id="n-rv"></span></a></nav>
+  <ul id="lado-mats"></ul>
+</header>
+<main id="conteudo" tabindex="-1">
+  <p id="aviso" role="status"></p>
+
+  <section id="v-caderno"><div class="pg">
+    <div class="alto"><div><h1 id="hoje"></h1><p id="placar"></p></div>
+      <label class="busca"><span class="vh">Buscar nas anotações</span><svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg><input id="busca" name="busca" type="search" placeholder="Buscar nas anotações…" autocomplete="off"></label>
+      <ol id="semana" aria-label="Próximos sete dias"></ol></div>
+    <div id="achados" class="card" hidden></div>
+    <div id="home" class="casa">
+      <div class="pilha">
+        <div class="card"><h2>Matérias do dia</h2><ul id="dia"></ul><details id="dia-esc"><summary>Trocar matérias de hoje</summary><div id="dia-ops"></div></details></div>
+        <div class="card"><h2>Revisar hoje</h2><ul id="h-rev" class="lin"></ul><p class="s" id="h-mais"></p></div>
+        <div class="card"><h2>Últimas anotações</h2><ul id="recentes" class="lin"></ul></div>
+      </div>
+      <div class="pilha"><div class="card" id="acertos"></div><div class="card" id="cal"></div></div>
+      <div class="toda"><h2>Matérias</h2><ul id="mats"></ul></div>
+    </div>
+    <footer>Tópicos do edital 01/2022, usados até sair o da FCC. Novidades na <a href="https://www.camarapoa.rs.gov.br/institucional/concursos">página de concursos da Câmara</a> e na <a href="https://www.concursosfcc.com.br">FCC</a>.</footer>
+  </div></section>
+
+  <section id="v-materia" hidden><div class="pg">
+    <div class="alto"><span class="ico" id="m-ico"></span><div class="cresce"><h1 id="m-nome"></h1><p id="m-info"></p></div><div id="m-bil"></div>
+      <div class="b"><button id="m-res">Novo resumo</button></div></div>
+    <div class="cols" id="m-cols">
+      <div class="card" id="m-edital"><h2>Tópicos do edital</h2><p class="s">Marque o que você já estudou: o tópico volta sozinho em Revisar.</p><ul id="m-tops" class="lin"></ul></div>
+      <div id="m-lado"><div class="card" id="m-soltas"><h2 id="m-soltas-t"></h2><ul id="m-notas" class="lin"></ul></div></div>
+    </div>
+  </div></section>
+
+  <section id="v-nota" hidden>
+    <p id="n-falta" class="pg"></p>
+    <div id="n-corpo" class="pg"><div class="folha"><div class="card">
+      <div class="cab"><a class="volta" id="n-volta" href="#caderno"><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg><span></span></a><span id="n-estado" role="status"></span></div>
+      <textarea id="n-tit" name="titulo" rows="1" aria-label="Título da anotação" placeholder="Título…" maxlength="160" autocomplete="off"></textarea>
+      <div class="onde"><select id="n-tipo" name="tipo" aria-label="Tipo"><option value="anotacao">Anotação</option><option value="resumo">Resumo</option></select><select id="n-alvo" name="topico" aria-label="Matéria e tópico"></select></div>
+      <div id="barra" role="toolbar" aria-label="Formatação">
+        <button data-cmd="marca" title="Ctrl+Shift+H">Marca-texto</button><button data-cmd="h2">Título</button><button data-cmd="h3">Subtítulo</button><button data-cmd="b" aria-label="Negrito"><b>N</b></button><button data-cmd="ul" aria-label="Lista"><svg class="ic" aria-hidden="true"><use href="#i-lista"/></svg></button><button data-cmd="ol" aria-label="Lista numerada"><svg class="ic" aria-hidden="true"><use href="#i-num"/></svg></button><button data-cmd="desfaz" aria-label="Desfazer"><svg class="ic" aria-hidden="true"><use href="#i-desfaz"/></svg></button><button data-cmd="refaz" aria-label="Refazer"><svg class="ic" aria-hidden="true"><use href="#i-refaz"/></svg></button>
+      </div>
+      <div id="editor" class="texto" role="textbox" aria-multiline="true" aria-label="Texto da anotação"></div>
+    </div><aside id="n-lado" aria-label="Ações e relacionados">
+      <div class="b"><button class="p" id="n-resumir">Criar resumo</button><button id="n-erro">Anotar erro</button><button class="x" id="n-excluir">Excluir</button></div>
+      <div id="n-mais"></div>
+      <p class="s" id="n-origem"></p>
+    </aside></div></div>
+  </section>
+
+  <section id="v-erros" hidden><div class="pg">
+    <div class="alto"><div><h1>Caderno de erros</h1><p id="e-info"></p></div><div class="b"><button class="p" id="e-novo"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg>Anotar erro</button></div></div>
+    <div class="par" id="e-filtros"><label>Matéria<select id="e-mat" name="materia"></select></label><label>Mostrar<select id="e-sit" name="situacao"><option value="abertos">Para refazer</option><option value="feitos">Já acertei</option><option value="todos">Todos</option></select></label></div>
+    <div id="e-motivos"></div>
+    <div id="e-lista"></div>
+  </div></section>
+
+  <section id="v-revisar" hidden><div class="pg">
+    <div class="alto"><div><h1>Revisar hoje</h1><p>Cada tópico volta 1, 7 e 30 dias depois do estudo.</p></div></div>
+    <div class="cols"><div class="card"><p id="rev-erros"></p><ul id="rev" class="lin"></ul></div><div class="card"><div id="rev-cal"></div><div id="rev-prox"></div><label class="prova">Data da prova<input type="date" id="prova" name="prova"></label></div></div>
+  </div></section>
+</main>
+</div>
+
+<dialog id="er" aria-labelledby="er-t"><form id="erf">
+  <h2 id="er-t"></h2>
+  <label>Questão<textarea id="er-questao" name="questao" rows="3" required placeholder="Cole o enunciado ou escreva a ideia cobrada…"></textarea></label>
+  <div class="par"><label>O que eu marquei<textarea id="er-marquei" name="marquei" rows="2"></textarea></label><label>O certo era<textarea id="er-certa" name="certa" rows="2"></textarea></label></div>
+  <label>Para não errar de novo<textarea id="er-regra" name="regra" rows="2" placeholder="A regra em uma frase sua…"></textarea></label>
+  <div class="par"><label>Por que errei<select id="er-motivo" name="motivo"></select></label><label>Matéria e tópico<select id="er-alvo" name="alvo"></select></label></div>
+  <label>Banca e ano (opcional)<input id="er-fonte" name="fonte" placeholder="Ex.: FCC 2025, TRT…" autocomplete="off"></label>
+  <p id="er-falha" role="alert"></p>
+  <div class="b"><button class="p" id="er-ok">Salvar erro</button><button type="button" id="er-x">Cancelar</button><button type="button" class="x" id="er-excluir">Excluir</button></div>
+</form></dialog>
+
+<dialog id="qd" aria-labelledby="qt"><form id="qf">
+  <h2 id="qt"></h2><p class="s" id="qinfo"></p>
+  <div class="par"><label>Questões feitas<input id="nf" name="feitas" type="number" inputmode="numeric" min="1" max="500" required autocomplete="off"></label><label>Acertos<input id="nc" name="certas" type="number" inputmode="numeric" min="0" required autocomplete="off"></label></div>
+  <div class="b"><button class="p">Somar questões</button><button type="button" id="qx">Cancelar</button><button type="button" id="qz">Zerar</button></div>
+</form></dialog>
+
+<div id="toast" role="status" hidden><span id="tmsg"></span><button id="desf">Desfazer</button></div>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.0/dist/purify.min.js"></script>
+<script src="logica.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
